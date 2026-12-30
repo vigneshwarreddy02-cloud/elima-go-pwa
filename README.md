@@ -20,9 +20,9 @@ python3 -m http.server 8000
 
 Then open `http://localhost:8000` on the computer or on a phone connected to the same network (use the computer's LAN IP on the phone; GPS may require HTTPS there).
 
-## Install on a phone
+## Open and install on a phone
 
-Serve this app from an HTTPS host, open its URL in Safari or Chrome, then choose **Add to Home Screen** / **Install app**. This creates a home-screen PWA, not a standalone Android APK or an App Store app.
+The `main` branch deploys to GitHub Pages. After the first successful **Deploy Elima Go PWA** workflow, open `https://vigneshwarreddy02-cloud.github.io/elima-go-pwa/` in Safari or Chrome and choose **Add to Home Screen** / **Install app**. This creates a home-screen PWA, not a standalone Android APK or an App Store app.
 
 ## Important pilot limitations
 
