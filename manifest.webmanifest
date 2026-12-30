@@ -1,0 +1,18 @@
+{
+  "name": "Elima Go - Pickup Logistics",
+  "short_name": "Elima Go",
+  "description": "Plan Elima Recycle pickup trips and find nearby logistics.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f8f6",
+  "theme_color": "#153d35",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
